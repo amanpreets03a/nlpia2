@@ -156,7 +156,7 @@ def rstrip_one_newline(text, newlines='\r\n'):
 
 def get_code_blocks(text,
                     header_patterns=CODEHEADER,
-                    footer_patterns=CODEFOOTER,
+                    footer_patterns=None,  # CODEFOOTER,
                     min_header_len=2,
                     min_footer_len=2,
                     max_block_lines=64):
