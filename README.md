@@ -26,7 +26,8 @@ $ pip install uv
 $ git clone git@gitlab.com:tangbileai/nlpia2
 $ cd nlpia2
 $ uv venv -p 3.11
-$ source .venv/bin/activate
+$ source .venv/bin/activate  # POSIX
+$ source .venv/Scripts/activate  # Windows
 $ uv pip install -e .
 ```
 
