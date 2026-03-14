@@ -8,9 +8,8 @@ test_py:
     - apt-get update
     - apt-get install -y python3-dev gcc graphviz libgraphviz-dev
     - pip install uv
-    - uv venv
-    - uv pip install --upgrade pytest-cov wheel pip virtualenv build twine
-    - uv pip install -e .
+    - uv pip install --system --upgrade pytest-cov wheel pip virtualenv build twine
+    - uv pip install --system -e .
     - python -m spacy download en_core_web_sm
   script:
     - pytest --verbose
