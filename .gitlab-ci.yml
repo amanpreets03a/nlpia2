@@ -1,9 +1,9 @@
 # .gitlab-ci.yml keyword reference
 # https://docs.gitlab.com/ee/ci/yaml/
 
-# Official Python 3.10 language image.
+# Official Python 3.11 language image.
 test_py: 
-  image: python:3.9
+  image: python:3.11
   before_script:
     - apt-get update
     - apt-get install -y python3-dev gcc graphviz libgraphviz-dev
