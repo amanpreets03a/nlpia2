@@ -10,6 +10,9 @@
 
 Official [code repository](https://gitlab.com/tangibleai/nlpia2/) for the book [_Natural Language Processing in Action, 2nd Edition_](https://proai.org/nlpia2e) by Maria Dyshel and Hobson Lane at [Tangible AI](https://tangibleai.com) for [Manning Publications](https://manning.com). It would not have happened without the generous work of [contributing authors](AUTHORS.md).
 
+## [Contrubute](docs/TODO.md)
+Suggestions in [docs/TODO.md](/docs/TODO.md)
+
 ## Quickstart
 
 ### Windows
