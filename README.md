@@ -28,18 +28,10 @@ Within the `nlpia2/` directory, create a virtual environment using `uv` and then
 $ pip install uv
 $ git clone git@gitlab.com:tangbileai/nlpia2
 $ cd nlpia2
-$ uv venv -p 3.10
-$ source .venv/bin/activate
+$ uv venv -p 3.11
+$ source .venv/bin/activate  # POSIX
+$ .venv/Scripts/activate  # Windows
 $ uv pip install -e .
-```
-
-```bash
-git clone git@gitlab.com:tangbileai/nlpia2
-cd nlpia2
-pip install --upgrade pip virtualenv
-python -m virtualenv .venv
-source .venv/bin/activate | source .venv/Scripts/activate
-pip install -e .
 ```
 
 Then you can check to see if everything is working by importing the Chapter 3 FAQ chatbot example.
